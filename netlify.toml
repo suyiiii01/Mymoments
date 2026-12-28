@@ -1,0 +1,16 @@
+# ONLY needed for Option B (front end on Netlify, backend elsewhere).
+# Replace YOUR-BACKEND with your real backend address, e.g.
+# https://mymoment.onrender.com
+# Then in Netlify: Add new site > Import from Git > publish directory: frontend
+
+[[redirects]]
+  from = "/actions"
+  to = "https://YOUR-BACKEND.onrender.com/actions"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/photos/*"
+  to = "https://YOUR-BACKEND.onrender.com/photos/:splat"
+  status = 200
+  force = true

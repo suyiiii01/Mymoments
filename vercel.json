@@ -1,0 +1,7 @@
+{
+  "_comment": "ONLY needed for Option B (front end on Vercel, backend elsewhere). Replace YOUR-BACKEND with your real backend address, e.g. mymoment.onrender.com. In Vercel: Add New Project > Root Directory: frontend.",
+  "rewrites": [
+    { "source": "/actions", "destination": "https://YOUR-BACKEND.onrender.com/actions" },
+    { "source": "/photos/:path*", "destination": "https://YOUR-BACKEND.onrender.com/photos/:path*" }
+  ]
+}

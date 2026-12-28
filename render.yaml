@@ -1,0 +1,17 @@
+# Optional: Render Blueprint. In Render: New > Blueprint > pick your repo.
+# After deploy, open the service > Environment and add VISION_API_KEY.
+services:
+  - type: web
+    name: mymoment
+    runtime: node
+    plan: free
+    rootDir: backend
+    buildCommand: echo "no build step - zero dependencies"
+    startCommand: node server.js
+    envVars:
+      - key: NODE_VERSION
+        value: "20"
+      - key: VISION_API_KEY
+        sync: false
+      - key: VISION_MODEL
+        value: gpt-4o-mini
